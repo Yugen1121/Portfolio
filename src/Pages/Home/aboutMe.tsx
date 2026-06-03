@@ -30,7 +30,7 @@ export default function AboutMe(){
     }, [])
     return <>
                 <div ref={bgRef} className="pfp absolute z-10 w-full h-full">
-                    <img ref={imgRef} src={img}/>
+                    
                 </div>
                 <div className="absolute z-20 AboutLayout1 w-full h-full">
                     <div className="flex-1"></div>
