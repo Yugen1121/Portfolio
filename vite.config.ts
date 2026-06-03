@@ -9,6 +9,6 @@ export default defineConfig({
     tailwindcss(),
     tsconfigPaths()
   ],
-  base: "/Portfolio/"
+  base: "/"
 
 })
